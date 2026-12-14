@@ -1,6 +1,6 @@
 # Hola, soy Juan José Collazos 👋
 
-**Python Developer** enfocado en backend · Cali, Colombia
+**Python Developer** enfocado en backend · Colombia
 
 - 💼 Trabajo en **Globant** construyendo APIs REST con **Python y FastAPI**.
 - 🎓 Estudio **Tecnología en Análisis y Desarrollo de Software** en el **SENA**.
