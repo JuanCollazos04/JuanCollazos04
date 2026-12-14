@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hola, soy Juan José Collazos 👋
 
-<!--
-**JuanCollazos04/JuanCollazos04** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Python Developer** enfocado en backend · Cali, Colombia
 
-Here are some ideas to get you started:
+- 💼 Trabajo en **Globant** construyendo APIs REST con **Python y FastAPI**.
+- 🎓 Estudio **Tecnología en Análisis y Desarrollo de Software** en el **SENA**.
+- 🗺️ Desarrollé como full stack una aplicación web de mapas de seguridad vial para Cali (PHP, JavaScript, PostgreSQL y MapServer).
+- 🔎 Busco un rol como **Python o Backend Developer junior**, remoto o híbrido.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologías
+
+| Área | Herramientas |
+| --- | --- |
+| Lenguajes | Python · Java · JavaScript · PHP |
+| Backend | FastAPI · Spring Boot · APIs REST |
+| Frontend | React · HTML5 · CSS3 |
+| Bases de datos | PostgreSQL · MySQL |
+| Nube y DevOps | Azure · Azure DevOps · Docker · Git |
+| Metodologías | Scrum · Kanban |
+
+## Proyectos
+
+- [**RepProductos**](https://github.com/JuanCollazos04/RepProductos): API REST de productos con Java, Spring Boot, PostgreSQL y Flyway.
+
+## Contacto
+
+- LinkedIn: [linkedin.com/in/juanjosecollazos](https://www.linkedin.com/in/juanjosecollazos/)
+- Email: jcollazos041@gmail.com
+
+---
+
+**English:** Python backend developer at Globant, building REST APIs with FastAPI. Studying Software Analysis and Development at SENA. Open to junior Python or Backend Developer roles, remote or hybrid.
